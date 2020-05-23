@@ -1,5 +1,5 @@
 # **USERS**
-| **column name**     | DATA TYPE | DETAILS                      |
+| **column name**     | datatype | details                      |
 |-----------------|-----------|------------------------------|
 | email           | string    | not null, unique, indexed    |
 | username        | string    | not null, unique, indexed    |
