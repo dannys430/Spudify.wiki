@@ -21,8 +21,8 @@ Spudify is a Spotify clone that allows users to play music, create playlists of 
 * playback remains uninterrupted as user navigates app
 
 4. Search (6/2 - 6/3)
-* filter songs, artists, albums, and playlists
-* play functionality from search section
+* using React transition group, filter songs, artists, albums, and playlists in real time
+* play functionality for content divs in search section
 * asynchronous API calls prevent blocking and allow for seamless UX
 
 6. Social (6/4 - 6/5)
