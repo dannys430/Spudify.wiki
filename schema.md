@@ -1,13 +1,15 @@
-| column name     | data type | constraints               |
-|-----------------|-----------|---------------------------|
-| email           | string    | not null, unique, indexed |
-| username        | string    | not null, unique          |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, unique          |
-| date of birth   | ?         | not null                  |
-| gender          | string    | not null                  |
-| country         | string    |                           |
-| premium?        | boolean   | not null                  |
-|                 |           |                           |
-| created_at      | datetime  |                           |
-| updated_at      | datetime  |                           |
+# **USERS**
+| **column name**     | DATA TYPE | DETAILS                      |
+|-----------------|-----------|------------------------------|
+| email           | string    | not null, unique, indexed    |
+| username        | string    | not null, unique, indexed    |
+| password_digest | string    | not null                     |
+| session_token   | string    | not null, unique, indexed    |
+| date of birth   | ?         | not null                     |
+| gender          | string    | not null                     |
+| country         | string    | not null, IP geolocation API |
+| premium plan    | boolean   | not null, default false      |
+| profile photo   | string    | Active Storage gem           |
+| phone number    | string    |                              |
+| created_at      | datetime  | not null                     |
+| updated_at      | datetime  | not null                     |
