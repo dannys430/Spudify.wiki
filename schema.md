@@ -26,20 +26,10 @@
 | created_at   | datetime | not null                |
 | updated_at   | datetime | not null                |
 
-# **PLAYLISTS**
-| **column name**     | **datatype** | **details**  |
-|--------------|----------|-------------------------|
-| name         | string   | not null, indexed       |
-| creator      | string   | not null                |
-| duration     | ?        | not null                |
-| song count   | integer  | not null                |
-| private      | boolean  | not null, default false |
-| playlist url | string   | not null                |
-| created_at   | datetime | not null                |
-| updated_at   | datetime | not null                |
+
 
 # **SONGS**
-**| column name  | datatype | details                 |**
+| **column name**     | **datatype** | **details**  |
 |--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | artist_id    | integer  | not null, indexed       |
@@ -50,7 +40,7 @@
 | updated_at   | datetime | not null                |
 
 # **ARTISTS**
-**| column name  | datatype | details                 |**
+| **column name**     | **datatype** | **details**  |
 |--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | verified     | boolean  | not null, default false |
