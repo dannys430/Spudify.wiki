@@ -16,10 +16,5 @@
 
 
 
-| column name               | datatype | details           |
-|---------------------------|----------|-------------------|
-| name                      | string   | not null, indexed |
-| creator                   | string   | not null          |
-| duration                  | ?        | not null          |
-| aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |          |                   |
+
 
