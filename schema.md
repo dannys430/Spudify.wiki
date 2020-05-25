@@ -15,7 +15,7 @@
 | updated_at      | datetime  | not null                     |
 
 # **PLAYLISTS**
-| **column name**  | **datatype** | **details**                 |
+| **column name**     | datatype | details                      |
 |--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | creator      | string   | not null                |
@@ -24,6 +24,22 @@
 | private      | boolean  | not null, default false |
 | playlist url | string   | not null                |
 
+# **SONGS**
+| **column name**     | datatype | details                      |
+| name         | string   | not null, indexed       |
+| artist_id    | integer  | not null, indexed       |
+| duration     | ?        | not null                |
+| liked        | boolean  | not null, default false |
+| song url     | string   | not null                |
+
+# **ARTISTS**
+| **column name**     | datatype | details                      |
+| name         | string   | not null, indexed       |
+| verified     | boolean  | not null, default false |
+| listeners/mo | integer  |                         |
+| about        | text     |                         |
+| top 5 songs  | ?        | ?                       |
+| artist url   | string   | not null                |
 
 
 
