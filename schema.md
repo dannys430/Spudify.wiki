@@ -1,4 +1,4 @@
-| **USERS**         |          |                              |
+| USERS             |          |                              |
 |-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | email             | string   | not null, unique, indexed    |
@@ -17,7 +17,7 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| **PLAYLISTS**         |          |                              |
+| PLAYLISTS         |          |                              |
 | column name       | datatype | details                      |
 | name              | string   | not null, indexed            |
 | description       | text     |                              |
@@ -31,7 +31,7 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| **ARTISTS**           |          |                              |
+| ARTISTS           |          |                              |
 | column name       | datatype | details                      |
 | name              | string   | not null, indexed            |
 | verified          | boolean  | not null, default false      |
@@ -44,32 +44,32 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| **ALBUMS**            |          |                              |
+| ALBUMS            |          |                              |
 | column name       | datatype | details                      |
 | name              | string   | not null, indexed            |
 | year              | date     | not null                     |
-| explicit          | boolean  | not null, default false      |
-| artist_id         | integer  |                              |
+| artist_id         | integer  | not null, indexed            |
 | likes_count       | integer  | not null, default 0          |
 | duration          | integer  | not null, default 0          |
-| song_count        | integer  | not null                     |
+| song_count        | integer  | not null, default 0          |
+| explicit          | boolean  | not null, default false      |
 | album photo       | ???      | Active Storage gem           |
 | album url         | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| **SONGS**             |          |                              |
+| SONGS             |          |                              |
 | column name       | datatype | details                      |
 | name              | string   | not null, indexed            |
-| year released     | ?        | not null                     |
-| artist_id         | integer  | not null, indexed            |
-| duration          | ?        | not null                     |
+| year              | date     | not null                     |
+| playlist_id       | integer  | not null???, indexed         |
+| album_id          | integer  | not null???, indexed         |
 | liked             | boolean  | not null, default false      |
-| private           | boolean  | not null, default false      |
-| explicit          | boolean  | not null                     |
+| duration          | integer  | not null                     |
+| listens_count     | integer  | not null, default 0          |
 | rating            | integer  |                              |
-| listens counter   | integer  |                              |
-| song photo        | ?        | Active Storage gem           |
+| explicit          | boolean  | not null, default: false     |
+| song photo        | ???      | Active Storage gem           |
 | song url          | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
