@@ -5,7 +5,7 @@
 | username        | string   | not null, unique, indexed    |
 | password_digest | string   | not null                     |
 | session_token   | string   | not null, unique, indexed    |
-| date of birth   | ?        | not null                     |
+| date of birth   | date     | not null                     |
 | gender          | string   | not null                     |
 | country         | string   | not null, IP geolocation API |
 | premium plan    | boolean  | not null, default false      |
