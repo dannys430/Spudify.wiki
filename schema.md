@@ -14,6 +14,16 @@
 | created_at      | datetime  | not null                     |
 | updated_at      | datetime  | not null                     |
 
+# **PLAYLISTS**
+| **column name**  | **datatype** | **details**                 |
+|--------------|----------|-------------------------|
+| name         | string   | not null, indexed       |
+| creator      | string   | not null                |
+| duration     | ?        | not null                |
+| song count   | integer  | not null                |
+| private      | boolean  | not null, default false |
+| playlist url | string   | not null                |
+
 
 
 
