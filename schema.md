@@ -27,7 +27,8 @@
 | updated_at   | datetime | not null                |
 
 # **SONGS**
-| column name  | datatype | details                 |
+**| column name  | datatype | details                 |**
+|--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | artist_id    | integer  | not null, indexed       |
 | duration     | ?        | not null                |
@@ -37,7 +38,8 @@
 | updated_at   | datetime | not null                |
 
 # **ARTISTS**
-| column name  | datatype | details                 |
+**| column name  | datatype | details                 |**
+|--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | verified     | boolean  | not null, default false |
 | listeners/mo | integer  |                         |
