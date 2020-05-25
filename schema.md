@@ -1,4 +1,4 @@
-| USERS           |          |                              |
+| **USERS**           |          |                              |
 |-----------------|----------|------------------------------|
 | column name     | datatype | details                      |
 | email           | string   | not null, unique, indexed    |
@@ -15,7 +15,7 @@
 | created_at      | datetime | not null                     |
 | updated_at      | datetime | not null                     |
 |                 |          |                              |
-| PLAYLISTS       |          |                              |
+| **PLAYLISTS**       |          |                              |
 | column name     | datatype | details                      |
 | name            | string   | not null, indexed            |
 | description     | text     |                              |
@@ -29,7 +29,7 @@
 | created_at      | datetime | not null                     |
 | updated_at      | datetime | not null                     |
 |                 |          |                              |
-| SONGS           |          |                              |
+| **SONGS**           |          |                              |
 | column name     | datatype | details                      |
 | name            | string   | not null, indexed            |
 | year released   | ?        | not null                     |
@@ -45,7 +45,7 @@
 | created_at      | datetime | not null                     |
 | updated_at      | datetime | not null                     |
 |                 |          |                              |
-| ARTISTS         |          |                              |
+| **ARTISTS**         |          |                              |
 | column name     | datatype | details                      |
 | name            | string   | not null, indexed            |
 | verified        | boolean  | not null, default false      |
@@ -58,7 +58,7 @@
 | created_at      | datetime | not null                     |
 | updated_at      | datetime | not null                     |
 |                 |          |                              |
-| ALBUMS          |          |                              |
+| **ALBUMS**          |          |                              |
 | column name     | datatype | details                      |
 | name            | string   | not null, indexed            |
 | year released   | ?        | not null                     |
