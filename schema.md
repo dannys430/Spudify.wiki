@@ -13,3 +13,13 @@
 | phone number    | string    |                              |
 | created_at      | datetime  | not null                     |
 | updated_at      | datetime  | not null                     |
+
+
+
+| column name | datatype | details           |
+|-------------|----------|-------------------|
+| name        | string   | not null, indexed |
+| creator     | string   | not null          |
+| duration    | ?        | not null          |
+
+
