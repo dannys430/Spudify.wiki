@@ -1,5 +1,5 @@
 # **USERS**
-| **column name**     | datatype | details                      |
+| **column name**     | **datatype** | **details**                      |
 |-----------------|-----------|------------------------------|
 | email           | string    | not null, unique, indexed    |
 | username        | string    | not null, unique, indexed    |
@@ -15,7 +15,7 @@
 | updated_at      | datetime  | not null                     |
 
 # **PLAYLISTS**
-| **column name**     | datatype | details                      |
+| **column name**     | **datatype** | **details**                      |
 |--------------|----------|-------------------------|
 | name         | string   | not null, indexed       |
 | creator      | string   | not null                |
@@ -25,7 +25,7 @@
 | playlist url | string   | not null                |
 
 # **SONGS**
-| **column name**     | datatype | details                      |
+| **column name**     | **datatype** | **details**                      |
 | name         | string   | not null, indexed       |
 | artist_id    | integer  | not null, indexed       |
 | duration     | ?        | not null                |
@@ -33,7 +33,7 @@
 | song url     | string   | not null                |
 
 # **ARTISTS**
-| **column name**     | datatype | details                      |
+| **column name**     | **datatype** | **details**                      |
 | name         | string   | not null, indexed       |
 | verified     | boolean  | not null, default false |
 | listeners/mo | integer  |                         |
