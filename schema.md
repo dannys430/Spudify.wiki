@@ -10,10 +10,6 @@
 | gender            | string   | not null                     |
 | phone number      | string   |                              |
 | country           | string   | not null, IP geolocation API |
-| premium           | boolean  | not null, default false      |
-| playlist_count    | integer  | not null, default 0          |
-| follower_count    | integer  | not null, default 0          |
-| profile photo     | ???      | Active Storage gem           |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
@@ -22,12 +18,7 @@
 | name              | string   | not null, indexed            |
 | description       | text     |                              |
 | user_id           | integer  | not null, indexed            |
-| likes_count       | integer  | not null, default 0          |
-| duration          | integer  | not null, default 0          |
-| song_count        | integer  | not null, default 0          |
 | private           | boolean  | not null, default false      |
-| playlist photo    | ???      | Active Storage gem           |
-| playlist url      | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
@@ -35,12 +26,7 @@
 | column name       | datatype | details                      |
 | name              | string   | not null, indexed            |
 | verified          | boolean  | not null, default false      |
-| monthly_listeners | integer  | not null, default 0          |
-| follower count    | integer  | not null, default 0          |
 | bio               | text     | not null                     |
-| top 5 songs       | ???      | ???                          |
-| artist photo      | ???      | Active Storage gem           |
-| artist url        | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
@@ -49,12 +35,7 @@
 | name              | string   | not null, indexed            |
 | year              | date     | not null                     |
 | artist_id         | integer  | not null, indexed            |
-| likes_count       | integer  | not null, default 0          |
-| duration          | integer  | not null, default 0          |
-| song_count        | integer  | not null, default 0          |
 | explicit          | boolean  | not null, default false      |
-| album photo       | ???      | Active Storage gem           |
-| album url         | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
@@ -69,7 +50,6 @@
 | listens_count     | integer  | not null, default 0          |
 | rating            | integer  |                              |
 | explicit          | boolean  | not null, default: false     |
-| song photo        | ???      | Active Storage gem           |
 | song url          | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
