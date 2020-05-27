@@ -1,4 +1,4 @@
-_| column name       | datatype | details                      |_
+| column name       | datatype | details                      |
 |-------------------|----------|------------------------------|
 | **USERS**             |          |                              |
 | email             | string   | not null, unique, indexed    |
