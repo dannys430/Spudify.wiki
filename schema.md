@@ -1,6 +1,5 @@
 
 | **USERS**             |          |                              |
-|-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | email             | string   | not null, unique, indexed    |
 | password_digest   | string   | not null                     |
