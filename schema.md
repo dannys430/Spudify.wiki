@@ -24,7 +24,7 @@
 | **ARTISTS**           |          |                              |
 | **column name**       | **datatype** | **details**                      |
 | artist_name       | string   | not null, indexed            |
-| bio               | text     | not null                     |
+| bio               | text     |                              |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
