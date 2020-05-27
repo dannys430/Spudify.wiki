@@ -55,14 +55,14 @@
 | created_at        | datetime   | not null                       |
 | updated_at        | datetime   | not null                       |
 |                   |            |                                |
-| LIKES             |            |                                |
+| **LIKES**             |            |                                |
 | **column name**       | **datatype** | **details**                      |
 | likeable          | references | polymorphic: true, index: true |
 | user_id           | integer    |                                |
 | created_at        | datetime   | not null                       |
 | updated_at        | datetime   | not null                       |
 |                   |            |                                |
-| FOLLOWS           |            |                                |
+| **FOLLOWS**           |            |                                |
 | **column name**       | **datatype** | **details**                      |
 | followable        | references | polymorphic: true, index: true |
 | user_id           | integer    |                                |
