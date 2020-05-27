@@ -13,7 +13,7 @@
 |                   |          |                              |
 | PLAYLISTS         |          |                              |
 | column name       | datatype | details                      |
-| name              | string   | not null, indexed            |
+| playlist_name     | string   | not null, indexed            |
 | description       | text     |                              |
 | user_id           | integer  | not null, indexed            |
 | private           | boolean  | not null, default false      |
@@ -22,14 +22,14 @@
 |                   |          |                              |
 | ARTISTS           |          |                              |
 | column name       | datatype | details                      |
-| name              | string   | not null, indexed            |
+| artist_name       | string   | not null, indexed            |
 | bio               | text     | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
 | ALBUMS            |          |                              |
 | column name       | datatype | details                      |
-| name              | string   | not null, indexed            |
+| album_name        | string   | not null, indexed            |
 | year              | date     | not null                     |
 | artist_id         | integer  | not null, indexed            |
 | explicit          | boolean  | not null, default false      |
@@ -38,12 +38,12 @@
 |                   |          |                              |
 | SONGS             |          |                              |
 | column name       | datatype | details                      |
-| name              | string   | not null, indexed            |
+| song_name         | string   | not null, indexed            |
 | year              | date     | not null                     |
 | album_id          | integer  | not null???, indexed         |
 | duration          | integer  | not null                     |
 | explicit          | boolean  | not null, default: false     |
-| song url          | string   | not null                     |
+| song_url          | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
