@@ -1,4 +1,4 @@
-| USERS             |          |                              |
+| **USERS**             |          |                              |
 |-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | email             | string   | not null, unique, indexed    |
@@ -11,7 +11,8 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| PLAYLISTS         |          |                              |
+| **PLAYLISTS**         |          |                              |
+|-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | playlist_name     | string   | not null, indexed            |
 | description       | text     |                              |
@@ -20,14 +21,16 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| ARTISTS           |          |                              |
+| **ARTISTS**           |          |                              |
+|-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | artist_name       | string   | not null, indexed            |
 | bio               | text     | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| ALBUMS            |          |                              |
+| **ALBUMS**            |          |                              |
+|-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | album_name        | string   | not null, indexed            |
 | year              | date     | not null                     |
@@ -36,7 +39,8 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-| SONGS             |          |                              |
+| **SONGS**             |          |                              |
+|-------------------|----------|------------------------------|
 | column name       | datatype | details                      |
 | song_name         | string   | not null, indexed            |
 | year              | date     | not null                     |
