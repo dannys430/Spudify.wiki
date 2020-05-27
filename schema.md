@@ -48,45 +48,23 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
-|                   |          |                              |
+| **PLAYS**             |            |                                |
+| **column name**       | **datatype** | **details**                      |
+| playable          | references | polymorphic: true, index: true |
+| user_id           | integer    |                                |
+| created_at        | datetime   | not null                       |
+| updated_at        | datetime   | not null                       |
+|                   |            |                                |
+| LIKES             |            |                                |
+| **column name**       | **datatype** | **details**                      |
+| likeable          | references | polymorphic: true, index: true |
+| user_id           | integer    |                                |
+| created_at        | datetime   | not null                       |
+| updated_at        | datetime   | not null                       |
+|                   |            |                                |
+| FOLLOWS           |            |                                |
+| **column name**       | **datatype** | **details**                      |
+| followable        | references | polymorphic: true, index: true |
+| user_id           | integer    |                                |
+| created_at        | datetime   | not null                       |
+| updated_at        | datetime   | not null                       |
