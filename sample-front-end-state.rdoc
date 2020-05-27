@@ -1,4 +1,6 @@
-NOTE: this sample front end state is based on this sample scenario: https://ibb.co/kqBSRqz
+NOTE: 
+- this sample front end state is based on this sample scenario: https://ibb.co/kqBSRqz
+- duration is represented in seconds.
 
 {
   entities: {
