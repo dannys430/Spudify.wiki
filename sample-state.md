@@ -1,1 +1,1 @@
-sample staet
+sample state
