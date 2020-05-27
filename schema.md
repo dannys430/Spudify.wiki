@@ -1,6 +1,6 @@
-| column name       | datatype | details                      |
 | **USERS**             |          |                              |
 |-------------------|----------|------------------------------|
+| column name       | datatype | details                      |
 | email             | string   | not null, unique, indexed    |
 | password_digest   | string   | not null                     |
 | session_token     | string   | not null, unique, indexed    |
