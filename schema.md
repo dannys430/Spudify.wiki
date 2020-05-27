@@ -48,6 +48,13 @@
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
+| **PLAYLIST SONGS**    |            |                                |
+| **column name**       | **datatype**   | **details**                        |
+| playlist_id       | integer    | not null, indexed              |
+| song_id           | integer    | not null, indexed              |
+| created_at        | datetime   | not null                       |
+| updated_at        | datetime   | not null                       |
+|                   |            |                                |
 | **PLAYS**             |            |                                |
 | **column name**       | **datatype** | **details**                      |
 | playable          | references | polymorphic: true, index: true |
