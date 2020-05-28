@@ -1,85 +1,79 @@
 Component Hierarchy:
-
-* Item 1
-* Item 2
-* Item 3
-* Item 3a
-    * Item 3b
-    * Item 3c
 * Root
     * App
-****NavBar
-(main component goes here)
-Footer
-The following routes, defined in App, will render components between NavBar and Footer.
+        * Nav
+        * (main component)
+        * Footer (media bar)
+
+
+
 
 **BEFORE SIGN UP / LOG IN**
 
-/home
+`/home`
 - Nav component (Spudify logo, Github, Sign up, Log In, Log Out)
 - Spudify Premium ad component (**bonus** link to 'Get Premium') 
 - Spudify Free ad component (link to 'Sign Up')
 - Footer component (**bonus** misc. links, socials)
 
-/signup
+`/signup`
 - Sign up form component
 
-/login
+`/login`
 - Login form component
 
 
 **AFTER SIGN UP / LOG IN**
 
-'HOME':
-/ (user show page - renders nav component, main component, and mediabar component)
+### 'HOME'
+`/` (user show page - renders nav component, main component, and mediabar component)
 
-'SEARCH':
-/search/  (filter playlists, artists, albums, songs and users)
+### 'SEARCH'
+`/search/`  (filter playlists, artists, albums, songs and users)
 renders search bar component, and search results component
 
-'YOUR LIBRARY':
-/collection/playlists (liked playlists)
+### 'YOUR LIBRARY'
+`/collection/playlists` (liked playlists)
 renders liked playlists component
 
-/collection/tracks    (liked songs)
+`/collection/tracks`    (liked songs)
 renders liked songs component
 
-/collection/albums    (liked albums)
+`/collection/albums`    (liked albums)
 renders liked albums component
 
-/collection/artists   (followed artists)
+`/collection/artists`   (followed artists)
 renders followed artists component
 
-/collection/podcasts  (**bonus** followed podcasts)
+`/collection/podcasts`  (**bonus** followed podcasts)
 renders followed podcasts component
 
 
+### CONTENT TYPES
 
-CONTENT TYPES:
-
-/playlist/id  
+`/playlist/id`  
 renders playlist-header component and media-list component
 
-/track/id (redirects to album/id)
+`/track/id` (redirects to album/id)
 
-/album/id
+`/album/id`
 renders album-header component and media-list component
 
-/artist/id  (Overview - "(5) Popular Songs, Albums, Singles & EPs")
+`/artist/id`  (Overview - "Popular Songs (5), Albums, Singles & EPs")
 renders artist-header component and artist-overview subcomponent
 
-/artist/id/related  (Related Artists)
+`/artist/id/related`  (Related Artists)
 renders artist-header component and related-artists subcomponent
 
-/artist/id/about  (About - "Biography")
+`/artist/id/about`  (About - "Biography")
 renders artist-header component and artist-bio subcomponent
 
 
 
-'ACCOUNT':
-/account/overview (renders 'Account Overview' component for signed-in user.
-/account/profile  (renders 'Edit Profile' form component, enabling user to update account details)
+### ACCOUNT
+`/account/overview` (renders 'Account Overview' component for signed-in user.
+`/account/profile`  (renders 'Edit Profile' form component, enabling user to update account details)
 
-MISC.
+### BONUS
 /browse/
 /genre/
