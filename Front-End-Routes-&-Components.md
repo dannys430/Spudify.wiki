@@ -6,22 +6,33 @@ Component Hierarchy:
         * Footer (media bar)
 
 
-**BEFORE SIGN UP / LOG IN**
-
-`/home`
-- Nav component (Spudify logo, Github, Sign up, Log In, Log Out)
-- SpudifyPremium ad component (**bonus** link to 'Get Premium') 
-- SpudifyFree ad component (link to 'Sign Up')
-- Footer component (**bonus** misc. links, socials)
-
-`/signup`
-- SignUp form component
-
-`/login`
-- Login form component
+***
 
 
-**AFTER SIGN UP / LOG IN**
+# BEFORE SIGN UP / LOG IN
+
+* `/home`
+    * Nav component (Spudify logo, Github, Sign up, Log In, Log Out)
+    * SpudifyPremium ad component (**bonus** link to 'Get Premium') 
+    * SpudifyFree ad component (link to 'Sign Up')
+    * Footer component (**bonus** misc. links, socials)
+
+* `/signup`
+    * SignUp form component
+
+* `/login`
+    * Login form component
+
+
+# AFTER SIGN UP / LOG IN
+
+
+### SMALL COMPONENTS
+* MediaNav component (nav bar with play button)
+* MediaDiv component (approx. 150px x 250px playable media divs for all content types
+* SongDiv component (approx. 700px x 50px playable song divs with song info, like name, artist name, duration)
+
+***
 
 ### 'HOME'
 * `/` (user show page - renders nav component, main component, and mediabar component)
@@ -115,11 +126,6 @@ Component Hierarchy:
 
 * `/account/profile`
     * EditProfile form component 
-
-### SMALL COMPONENTS
-* MediaNav component (nav bar with play button)
-* MediaDiv component (approx. 150px x 250px playable media divs for all content types
-* SongDiv component (approx. 700px x 50px playable song divs with song info, like name, artist name, duration)
 
 ### BONUS
 /browse/
