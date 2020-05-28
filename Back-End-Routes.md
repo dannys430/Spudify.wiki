@@ -4,7 +4,7 @@
 
 **API Endpoints**
    
-USERS:
+**USERS**
 * GET     /users/id (show page for signed in user - 'spudify.com/')
 - GET     /users    (via search only)
 - POST    /users    (Sign Up - username is auto-generated as a unique SecureRandom hash.)
@@ -21,21 +21,21 @@ USERS:
   - POST    /users/id/follows/??? (creates follow)
   - DELETE  /users/id/follows/??? (deletes follow)
 
-SESSIONS:
+**SESSIONS**
 - POST    /session  (Log In)
 - DELETE  /session  (Log Out)
 
-PLAYLISTS:
+**PLAYLISTS**
 - GET     /playlists/id   (playlist show page)
 - POST    /playlists      (Create Playlist)
 - PATCH   /playlists/id   (Update Playlist - add/remove songs, change playlist name/description)
 - DELETE  /playlists/id   (Delete Playlist)
 
-ARTISTS:
+**ARTISTS**
 - GET     /artists/id     (artist show page)
 
-ALBUMS:
+**ALBUMS**
 - GET     /albums/id      (album show page)
 
-SONGS:
+**SONGS**
 - GET     /songs/id       (retrieves song for playback)
