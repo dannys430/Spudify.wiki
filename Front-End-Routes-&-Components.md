@@ -26,7 +26,7 @@ Component Hierarchy:
 **AFTER SIGN UP / LOG IN**
 
 ### 'HOME'
-`/` (user show page - renders nav component, main component, and mediabar component)
+* `/` (user show page - renders nav component, main component, and mediabar component)
     * main component
         * recently played
 
