@@ -1,8 +1,8 @@
 
-HTML:
-- GET / StaticPagesController#root
+**HTML**
+* GET / StaticPagesController#root
 
-API Endpoints:
+**API Endpoints**
    
 USERS:
 - GET     /users/id (show page for signed in user - 'spudify.com/')
