@@ -7,7 +7,7 @@ Component Hierarchy:
     * Item 3b
     * Item 3c
 * Root
-    *App
+    * App
 ****NavBar
 (main component goes here)
 Footer
