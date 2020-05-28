@@ -8,7 +8,8 @@ Component Hierarchy:
 
 
 * (main component)
-    * recently played.   - `/home`
+    * recently-played component (all content types)   - `/home`
+    * 
 
 
 
