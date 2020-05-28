@@ -3,6 +3,7 @@ Component Hierarchy:
     * App
         * Nav
         * (main component)
+            * recently played (`/home`)
         * Footer (media bar)
 
 
