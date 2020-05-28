@@ -3,11 +3,10 @@
 
 * `GET / StaticPagesController#root`
 
-***
 # API Endpoints
 
 **USERS**
-* GET     /users/id (show page for signed in user - 'spudify.com/')
+- GET     /users/id (show page for signed in user - 'spudify.com/')
 - GET     /users    (via search only)
 - POST    /users    (Sign Up - username is auto-generated as a unique SecureRandom hash.)
 - PATCH   /users/id (Update Profile)
