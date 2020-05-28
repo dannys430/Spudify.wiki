@@ -26,16 +26,13 @@ Component Hierarchy:
 ### 'HOME'
 * `/` (user show page - renders nav component, main component, and mediabar component)
     * HomeNav component
-        * ProfileDiv component
     * HomeMain component
         * RecentlyPlayed component
             * MediaDiv component(s) representing recently played content
 
 ### 'SEARCH'
 * `/search`
-    * SearchNav component
-        * SearchBar component ('Search for Artists, Songs, or Playlists')
-        * ProfileDiv component
+    * SearchNav component ('Search for Artists, Songs, or Playlists')
     * SearchMain
         * RecentlySearched component (only displays if search field is empty and recent searches exist)
             * MediaDiv component(s) representing recently searched songs, artists, albums, or playlists
@@ -50,13 +47,14 @@ Component Hierarchy:
                 * MediaDiv component(s) representing searched playlists  
      
 ### 'YOUR LIBRARY'
-* `/collection/tracks`
+* `/collection/tracks` (this is just a PLAYLIST with all user's liked songs)
+    * MediaNav component (nav bar with play button)
     * PlaylistHeader component
     * SongList component
-        * SongDiv component(s) (these are the individual song 'children' of the SongList 'parent' component)
+        * SongDiv component(s) (these are the playable song 'children' of the SongList 'parent' component)
 
 * `/collection/playlists`
-    * LibraryNav component
+    * LibraryNav component ('Liked Songs, Playlists, Artists, Albums' buttons)
     * LibraryPlaylists component
         * MediaDiv component(s) representing liked playlists
 
@@ -71,37 +69,42 @@ Component Hierarchy:
         * MediaDiv component(s) representing liked albums
 
 
-
 ### CONTENT TYPES
 
 * `/playlist/id`  
+    * MediaNav component (nav bar with play button)
     * PlaylistHeader component
     * SongList component
         * SongDiv component(s)
 
-
 * `/track/id` (redirects to album/id)
 
 * `/album/id`
+    * MediaNav component
     * AlbumHeader component
     * SongList component
         * SongDiv component(s)
 
 * `/artist/id`  ("Overview")
+    * MediaNav component
     * ArtistHeader component
     * ArtistMain component
         * PopularSongs component
             * SongDiv component(s) (maximum of 5)
-        * Albums component ('Albums' - actual albums comprised of more than one song)
-        * Albums component ('Singles' - 'albums' with one song)
+        * ArtistAlbums component ('Albums' - actual albums comprised of more than one song)
+            * MediaDiv component(s) representing artist's albums
+        * ArtistAlbums component ('Singles' - 'albums' with one song)
+            * MediaDiv component(s) representing artist's singles
 
 * `/artist/id/related`  ("Related Artists")
+    * MediaNav component
     * ArtistHeader component
     * ArtistMain component
         * RelatedArtists component
             * MediaDiv component(s) representing similar artists
 
 * `/artist/id/about`  ("About")
+    * MediaNav component
     * ArtistHeader component
     * ArtistMain component
         * ArtistBio component
@@ -114,10 +117,9 @@ Component Hierarchy:
     * EditProfile form component 
 
 ### SMALL COMPONENTS
-* MediaDiv component (200px x 300px div representing a playable media type.  They appear in 'Home', 'Search', and 'Your Library')
-* SongDiv component (subcomponent of SongList.  Represent individual songs that appear in albums, playlists, etc.)
-* Like component (heart icon)
-
+* MediaNav component (nav bar with play button)
+* MediaDiv component (approx. 150px x 250px playable media divs for all content types
+* SongDiv component (approx. 700px x 50px playable song divs with song info, like name, artist name, duration)
 
 ### BONUS
 /browse/
