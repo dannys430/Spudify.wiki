@@ -4,6 +4,8 @@
 
 **API Endpoints**
    
+***
+
 **USERS**
 * GET     /users/id (show page for signed in user - 'spudify.com/')
 - GET     /users    (via search only)
