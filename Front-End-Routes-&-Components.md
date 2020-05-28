@@ -80,7 +80,7 @@ Component Hierarchy:
         * MediaDiv component(s) representing liked albums
 
 
-### CONTENT TYPES
+### 'PLAYLIST, TRACK, ALBUM, ARTIST'
 
 * `/playlist/id`  
     * MediaNav component (nav bar with play button)
@@ -128,5 +128,5 @@ Component Hierarchy:
     * EditProfile form component 
 
 ### BONUS
-/browse/
-/genre/
+* `/browse`
+* `/genre`
