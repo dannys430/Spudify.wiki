@@ -27,6 +27,8 @@ Component Hierarchy:
 
 ### 'HOME'
 `/` (user show page - renders nav component, main component, and mediabar component)
+    * main component
+        * recently played
 
 ### 'SEARCH'
 `/search/`  (filter playlists, artists, albums, songs and users)
