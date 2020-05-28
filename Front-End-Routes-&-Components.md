@@ -1,4 +1,6 @@
-Our components are organized as follows:
+Component Hierarchy:
+* Root
+ - App
 
 Root
 App
