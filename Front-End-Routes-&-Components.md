@@ -1,10 +1,9 @@
 Component Hierarchy:
 * Root
     * App
-        * Nav
-        * (main component)
+        * Left Nav ('Home, Search, Your Library, Create Playlist, Liked Songs, list of user playlists')
+        * MAIN COMPONENT
         * Footer (media bar)
-
 
 ***
 
@@ -26,6 +25,7 @@ Component Hierarchy:
 
 # AFTER SIGN UP / LOG IN
 
+## MAIN COMPONENT...
 
 ### SMALL COMPONENTS
 * MediaNav component (nav bar with play button)
