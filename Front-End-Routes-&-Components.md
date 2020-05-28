@@ -10,12 +10,12 @@ Component Hierarchy:
 
 `/home`
 - Nav component (Spudify logo, Github, Sign up, Log In, Log Out)
-- Spudify Premium ad component (**bonus** link to 'Get Premium') 
-- Spudify Free ad component (link to 'Sign Up')
+- SpudifyPremium ad component (**bonus** link to 'Get Premium') 
+- SpudifyFree ad component (link to 'Sign Up')
 - Footer component (**bonus** misc. links, socials)
 
 `/signup`
-- Sign up form component
+- SignUp form component
 
 `/login`
 - Login form component
@@ -53,39 +53,39 @@ Component Hierarchy:
 
 ### CONTENT TYPES
 
-`/playlist/id`  
+* `/playlist/id`  
     * PlaylistHeader component
     * SongList component
 
-`/track/id` (redirects to album/id)
+* `/track/id` (redirects to album/id)
 
-`/album/id`
+* `/album/id`
     * AlbumHeader component
     * SongList component
 
-`/artist/id`  ("Overview")
+* `/artist/id`  ("Overview")
     * ArtistHeader component
         * PopularSongs component
         * Albums component
         * Singles component
 
-`/artist/id/related`  ("Related Artists")
+* `/artist/id/related`  ("Related Artists")
     * ArtistHeader component
         * RelatedArtists component
 
-`/artist/id/about`  ("About")
+* `/artist/id/about`  ("About")
     * ArtistHeader component
         * ArtistBio component
 
 ### ACCOUNT
-`/account/overview`
+* `/account/overview`
     * AccountOverview component
 
-`/account/profile`
+* `/account/profile`
     * EditProfile form component 
 
 ### SUB COMPONENTS
-- SongComponent (individual songs that appear in albums, playlists, etc.)
+* SongComponent (individual songs that appear in albums, playlists, etc.)
 
 ### BONUS
 /browse/
