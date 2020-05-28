@@ -4,9 +4,7 @@ Component Hierarchy:
         * Left Nav ('Home, Search, Your Library, Create Playlist, Liked Songs, list of user playlists')
         * MAIN COMPONENT
         * Footer (media bar)
-
 ***
-
 
 # BEFORE SIGN UP / LOG IN
 
@@ -22,26 +20,27 @@ Component Hierarchy:
 * `/login`
     * Login form component
 
+***
 
 # AFTER SIGN UP / LOG IN
 
 ## MAIN COMPONENT...
 
-### SMALL COMPONENTS
+### small components
 * MediaNav component (nav bar with play button)
 * MediaDiv component (approx. 150px x 250px playable media divs for all content types
 * SongDiv component (approx. 700px x 50px playable song divs with song info, like name, artist name, duration)
 
 ***
 
-### 'HOME'
+### 'Home'
 * `/` (user show page - renders nav component, main component, and mediabar component)
     * HomeNav component
     * HomeMain component
         * RecentlyPlayed component
             * MediaDiv component(s) representing recently played content
 
-### 'SEARCH'
+### 'Search'
 * `/search`
     * SearchNav component ('Search for Artists, Songs, or Playlists')
     * SearchMain
@@ -57,7 +56,7 @@ Component Hierarchy:
             * SearchPlaylists component
                 * MediaDiv component(s) representing searched playlists  
      
-### 'YOUR LIBRARY'
+### 'Your Library'
 * `/collection/tracks` (this is just a PLAYLIST with all user's liked songs)
     * MediaNav component (nav bar with play button)
     * PlaylistHeader component
@@ -80,7 +79,7 @@ Component Hierarchy:
         * MediaDiv component(s) representing liked albums
 
 
-### 'PLAYLIST, TRACK, ALBUM, ARTIST'
+### 'Playlist, Track, Album, Artist'
 
 * `/playlist/id`  
     * MediaNav component (nav bar with play button)
@@ -120,13 +119,13 @@ Component Hierarchy:
     * ArtistMain component
         * ArtistBio component
 
-### ACCOUNT
+### Account
 * `/account/overview`
     * AccountOverview component
 
 * `/account/profile`
     * EditProfile form component 
 
-### BONUS
+### Bonus
 * `/browse`
 * `/genre`
