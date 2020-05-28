@@ -6,13 +6,6 @@ Component Hierarchy:
         * Footer (media bar)
 
 
-
-* (main component)
-    * recently-played component (all content types)   - `/home`
-    * 
-
-
-
 **BEFORE SIGN UP / LOG IN**
 
 `/home`
@@ -32,8 +25,34 @@ Component Hierarchy:
 
 ### 'HOME'
 * `/` (user show page - renders nav component, main component, and mediabar component)
-    * main component
-        * recently played
+    * RecentlyPlayed component
+
+### 'SEARCH'
+* '/search'
+    * SearchBar component
+    * RecentlySearched component
+
+### 'YOUR LIBRARY'
+* '/collection/tracks'
+    * PlaylistHeader component
+    * SongList component
+
+* '/collection/playlists'
+    - (div linked to `/collection/tracks`)
+    * LibraryHeader component
+    * LikedPlaylists component
+
+* '/collection/artists'
+    * LibraryHeader component
+    * FollowedArtists component
+
+* '/collection/albums'
+    * LibraryHeader component
+    * LikedAlbums component
+
+* (main component)
+    * recently-played component (all content types)   - `/`
+    * recently-searched component (all content types)
 
 ### 'SEARCH'
 `/search/`  (filter playlists, artists, albums, songs and users)
@@ -59,12 +78,12 @@ renders followed podcasts component
 ### CONTENT TYPES
 
 `/playlist/id`  
-renders playlist-header component and media-list component
+renders playlist-header component and song-list component
 
 `/track/id` (redirects to album/id)
 
 `/album/id`
-renders album-header component and media-list component
+renders album-header component and song-list component
 
 `/artist/id`  (Overview - "Popular Songs (5), Albums, Singles & EPs")
 renders artist-header component and artist-overview subcomponent
