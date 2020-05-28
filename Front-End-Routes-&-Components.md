@@ -26,7 +26,7 @@ Component Hierarchy:
 
 ## MAIN COMPONENT...
 
-### small components
+### small components key:
 * MediaNav component (nav bar with play button)
 * MediaDiv component (approx. 150px x 250px playable media divs for all content types
 * SongDiv component (approx. 700px x 50px playable song divs with song info, like name, artist name, duration)
