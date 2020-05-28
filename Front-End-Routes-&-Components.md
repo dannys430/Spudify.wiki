@@ -1,6 +1,6 @@
 Component Hierarchy:
 * Root
- - App
+> App
 
 Root
 App
