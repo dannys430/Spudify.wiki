@@ -13,14 +13,14 @@
 - `DELETE  /users/id` (Delete Profile)
 
 --likes:  
-  - `GET     /users/id/likes/???`   (retrieves the songs/playlists/albums that the user has liked)
-  - `POST    /users/id/likes/???`   (create like)
-  - `DELETE  /users/id/likes/???`   (delete like)
+  - `GET     /users/id/likes/`         (retrieves the songs/playlists/albums that the user has liked)
+  - `POST    /users/id/likes/`         (create like)
+  - `DELETE  /users/id/likes/:like_id` (delete like)
 
 --follows:
-  - `GET     /users/id/follows/???` (retrieves the artists that the user has followed)
-  - `POST    /users/id/follows/???` (creates follow)
-  - `DELETE  /users/id/follows/???` (deletes follow)
+  - `GET     /users/id/follows/`           (retrieves the artists that the user has followed)
+  - `POST    /users/id/follows/`           (creates follow)
+  - `DELETE  /users/id/follows/:follow_id` (deletes follow)
 
 ### session
 - `POST    /session`  (Log In)
