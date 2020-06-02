@@ -25,8 +25,8 @@ NOTE:
         photoUrl: 'example.com',
         bio: 'lorem ipsum'
         albumIds: [69]
-        plays: 12,406,525, **(total monthly song play count among all users)**
-        follows: 2,128,005 ((*(2,128,005 users follow this artist)*))
+        plays: 12,406,525,    **total monthly song play count among all users**
+        follows: 2,128,005    **2,128,005 users follow this artist**
       }
     },
     albums: {
@@ -38,7 +38,7 @@ NOTE:
         explicit: false,
         photoUrl: 'example.com',
         artistId: 42,
-        likes: 528 ((*(528 users like this album)*))
+        likes: 528    **528 users like this album**
       }
     },
     songs: {
