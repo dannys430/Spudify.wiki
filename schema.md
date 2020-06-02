@@ -57,7 +57,7 @@
 |                   |            |                                |
 | **PLAYS**             |            |                                |
 | **column name**       | **datatype** | **details**                      |
-| playable_id          | bigint | polymorphic: true, index: true |
+| playable_id          | bigint |  |
 | playable_type           | string    |                                |
 | plays           | integer    |                                |
 | created_at        | datetime   | not null                       |
