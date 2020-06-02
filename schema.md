@@ -57,24 +57,24 @@
 |                   |            |                                |
 | **PLAYS**             |            |                                |
 | **column name**       | **datatype** | **details**                      |
-| playable_id          | bigint |  |
-| playable_type           | string    |                                |
-| plays           | integer    |                                |
+| playable_id       | bigint     |                                |
+| playable_type     | string     | artist,                        |
+| plays             | integer    | play counter                   |
 | created_at        | datetime   | not null                       |
 | updated_at        | datetime   | not null                       |
 |                   |            |                                |
 | **LIKES**             |            |                                |
 | **column name**       | **datatype** | **details**                      |
-| likeable_id          | bigint | polymorphic: true, index: true |
-| likeable_type           | string    |                                |
-| likes           | integer    |                                |
+| likeable_id       | bigint     |                                |
+| likeable_type     | string     | album, playlist, song,         |
+| likes             | integer    | like counter                   |
 | created_at        | datetime   | not null                       |
 | updated_at        | datetime   | not null                       |
 |                   |            |                                |
 | **FOLLOWS**           |            |                                |
 | **column name**       | **datatype** | **details**                      |
-| followable_id        | bigint | polymorphic: true, index: true |
-| followable_type           | string    |                                |
-| likes           | integer    |                                |
+| followable_id     | bigint     |                                |
+| followable_type   | string     | artist, user,                  |
+| follows           | integer    | follow counter                 |
 | created_at        | datetime   | not null                       |
 | updated_at        | datetime   | not null                       |
