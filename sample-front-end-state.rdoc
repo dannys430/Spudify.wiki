@@ -10,12 +10,24 @@ NOTE:
         username: 'dannys430',
         name: 'Danny Singer',
         photoUrl: 'example.com'
-        authoredPlaylistIds: [],
-        likedSongIds: [151, 152],
-        likedAlbumIds: [69],
+        authoredPlaylistIds: [1],
         likedPlaylistIds: [],
+        likedSongIds: [151, 152, 165],
+        likedAlbumIds: [69],
         followedArtistIds: [42],
-        followerIds: []
+        followerIds: [88]
+      },
+      88: {
+        id: 88,
+        username: 'musicluvr',
+        name: 'Jen Artford',
+        photoUrl: 'example.com'
+        authoredPlaylistIds: [],
+        likedPlaylistIds: [1],
+        likedSongIds: [159, 165, 170, 173],
+        likedAlbumIds: [69, 70],
+        followedArtistIds: [42, 43],
+        followerIds: [17]
       }
     },
     artists: {
@@ -26,7 +38,16 @@ NOTE:
         bio: 'lorem ipsum'
         albumIds: [69]
         plays: 12,406,525,    **MONTHLY total song play count among all users**
-        follows: 2,128,005    **2,128,005 users follow this artist**
+        follows: 2,128,005    **total follower count**
+      },
+      43: {
+        id: 43,
+        name: 'Britney Spears',
+        photoUrl: 'example.com',
+        bio: 'lorem ipsum'
+        albumIds: [70]
+        plays: 15,622,548,    **MONTHLY total song play count among all users**
+        follows: 3,628,783    **total follower count**
       }
     },
     albums: {
@@ -40,7 +61,18 @@ NOTE:
         artistId: 42,
         songIds: [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163],
         likes: 5,293    **total like count among all users**
-      }
+      },
+      70: {
+        id: 70,
+        name: 'Circus',
+        year: 2008,
+        duration: 2771,
+        explicit: false,
+        photoUrl: 'example.com',
+        artistId: 43,
+        songIds: [164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174],
+        likes: 7,092    **total like count among all users**
+      },
     },
     playlists: { 
       1: {
@@ -48,7 +80,7 @@ NOTE:
         name: 'party hits',
         duration: 9627,
         authorId: 17,
-        songIds: [151, 152],
+        playlistSongIds: [8, 82, 151, 152, 165, 327, 558, 923],    **also includes songs not in sample state**
         likes: 23    **total like count among all users**
       }
     },
@@ -96,6 +128,28 @@ NOTE:
         audioUrl: 'example.com',
         plays: 56,039,493,    **ALL TIME total song play count among all users**
         likes: 10,446    **total like count among all users** 
+      },
+      164: {
+        id: 164,
+        songName: 'Womanizer',
+        year: 2008,
+        duration: 224,
+        explicit: false,
+        albumId: 70,
+        audioUrl: 'example.com',
+        plays: 42,942,088,    **ALL TIME total song play count among all users**
+        likes: 9,335    **total like count among all users** 
+      },
+      165: {
+        id: 165,
+        songName: 'Circus',
+        year: 2008,
+        duration: 192,
+        explicit: false,
+        albumId: 70,
+        audioUrl: 'example.com',
+        plays: 62,116,583,    **ALL TIME total song play count among all users**
+        likes: 17,905    **total like count among all users** 
       }
     },
     ui: {
