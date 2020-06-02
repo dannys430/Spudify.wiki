@@ -9,31 +9,36 @@ NOTE:
         id: 17,
         username: 'dannys430',
         name: 'Danny Singer',
+        photoUrl: 'example.com'
+        authoredPlaylistIds: [],
         likedSongIds: [151, 152],
-        likedAlbumIds: [],
-        followedArtistIds: [42]
+        likedAlbumIds: [69],
+        likedPlaylistIds: [],
+        followedArtistIds: [42],
+        followerIds: []
       }
     },
     artists: {
       42: {
         id: 42,
-        artistName: 'Mariah Carey',
-        photoUrl: 'example.com/',
+        name: 'Mariah Carey',
+        photoUrl: 'example.com',
+        bio: 'lorem ipsum'
         albumIds: [69]
-        writtenSongsIds: [150, 151, 152, 153],
-        followers: [42]
+        plays: 12,406,525 ((*(this artist's songs were played (through albums or playlists) 12,406,525 times by all users this month)*)),
+        follows: 2,128,005 ((*(2,128,005 users follow this artist)*))
       }
     },
     albums: {
       69: {
         id: 69,
-        albumName: 'Memoirs of an imperfect Angel',
+        name: 'Memoirs of an imperfect Angel',
         year: 2008,
         duration: 4320,
         explicit: false,
-        albumPhotoUrl: 'http://spudify.com/images/albums/69',
+        photoUrl: 'example.com',
         artistId: 42,
-        likes: 238947
+        likes: 528 ((*(528 users like this album)*))
       }
     },
     songs: {
@@ -44,7 +49,7 @@ NOTE:
         duration: 240,
         explicit: false,
         albumId: 69,
-        songPlayerIds: [17]
+        audioUrl: 'example.com'
       },
       151: {
         id: 151,
@@ -53,8 +58,7 @@ NOTE:
         duration: 242,
         explicit: false,
         albumId: 69,
-        songLikerIds: [17],
-        songPlayerIds: [17]
+        audioUrl: 'example.com'
       },
       152: {
         id: 152,
@@ -63,8 +67,7 @@ NOTE:
         duration: 267,
         explicit: false,
         albumId: 69,
-        songLikerIds: [17],
-        songPlayerIds: [17]
+        audioUrl: 'example.com'
       },
       153: {
         id: 153,
@@ -73,13 +76,13 @@ NOTE:
         duration: 243,
         explicit: false,
         albumId: 69,
-        songPlayerIds: [17]
+        audioUrl: 'example.com'
       }
     },
     ui: {
       loading: true/false,
-      playedSongIds: [150, 151, 152, 153],
-      playedAlbumIds: [69],
+      audioUrl: 'example.com',
+      playing: true/false
     },
     errors: {
       login: ['Incorrect username or password'],
