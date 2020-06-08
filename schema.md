@@ -42,9 +42,7 @@
 | song_name         | string   | not null, indexed            |
 | year              | date     | not null                     |
 | album_id          | integer  | not null???, indexed         |
-| duration          | integer  | not null                     |
 | explicit          | boolean  | not null, default: false     |
-| song_url          | string   | not null                     |
 | created_at        | datetime | not null                     |
 | updated_at        | datetime | not null                     |
 |                   |          |                              |
